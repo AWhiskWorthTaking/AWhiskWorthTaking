@@ -5,139 +5,315 @@
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
 <html>
-<style>
-.logo {
- color: #556B3C !important;
+	<style>
+:root {
+    --cake-pink: #c98ba1;
+    --cake-cream: #fff8f3;
+    --cake-brown: #5d4a42;
+    --cake-blush: #f4e7eb;
 }
 
+/* Page background */
+body {
+    background-color: #fff8f1 !important;
+    background-color: var(--cake-cream);
+}
+
+/* Main content */
+#main {
+    background-color: #fff8f1 !important;
 h1, h2, h3 {
- color: #556B3C !important;
+    color: var(--cake-brown);
 }
 
+/* Header logo */
+.logo {
+    color: #d87aa3 !important;
+}
+
+/* Main headings */
+h1, h2 {
+    color: #d87aa3 !important;
+    color: var(--cake-pink) !important;
+}
+
+/* Buttons */
 .button,
 input[type="submit"] {
- background: #A5B177 !important;
- border-color: #A5B177 !important;
- color: white !important;
+    background: #d87aa3 !important;
+    background-color: var(--cake-pink) !important;
+    border-color: var(--cake-pink) !important;
+    color: white !important;
+    border-color: #d87aa3 !important;
 }
 
-.button:hover {
- background: #CB6D80 !important;
+/* Navigation links */
+#nav a {
+    color: #5c4033 !important;
 }
 
-a {
- color: #CB6D80 !important;
-}
-
+/* Footer */
+#intro,
 #footer {
- background: #F7F5F0 !important;
+    background-color: #f8e7ef !important;
 }
+
+/* Intro section */
+#intro {
+    background-color: #f8e7ef !important;
+    background-color: var(--cake-blush);
+}
+
 </style>
+	<head>
+		<title>A Whisk Worth Taking</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
 
-<head>
-    <title>A Whisk Worth Taking</title>
+		<!-- Wrapper -->
+<div id="intro">
+    <h1>A Whisk Worth Taking</h1>
+    <p>Bespoke celebration cakes, cupcakes and sweet treats made with love for every occasion.</p>
 
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <ul class="actions">
+        <li>
+            <a href="#main" class="button icon solid solo fa-arrow-down scrolly">
+                Continue
+            </a>
+        </li>
+    </ul>
+</div>
 
-    <link rel="stylesheet" href="assets/css/main.css" />
-    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+				<!-- Header -->
+					<header id="header">
+						<a href="index.html" class="logo">A Whisk Worth Taking</a>
+					</header>
 
-</head>
+				<!-- Nav -->
+					<nav id="nav">
+						<ul class="links">
+    <li class="active"><a href="index.html">Home</a></li>
+    <li><a href="#cakes">My Cakes</a></li>
+    <li><a href="#contact">Contact</a></li>
+    </ul>
+					</nav>
 
-<body class="is-preload">
+				<!-- Main -->
+					<div id="main">
 
-<div id="wrapper" class="fade-in">
-
-    <!-- Intro -->
-    <div id="intro">
-
-        <h1>A Whisk Worth Taking</h1>
-
-        <p>
-            Bespoke celebration cakes, cupcakes and sweet treats
-            made with love for every occasion.
-        </p>
-
-        <ul class="actions">
-            <li>
-                <a href="#main" class="button icon solid solo fa-arrow-down scrolly">
-                    Continue
-                </a>
-            </li>
-        </ul>
-
-    </div>
-
-    <!-- Header -->
-    <header id="header">
-        <a href="index.html" class="logo">A Whisk Worth Taking</a>
-    </header>
-
-    <!-- Navigation -->
-    <nav id="nav">
-
-        <ul class="links">
-            <li class="active"><a href="index.html">Home</a></li>
-            <li><a href="#cakes">My Cakes</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-
-        <ul class="icons">
-            <li>
-                <a href="#" class="icon brands fa-facebook-f">
-                    <span class="label">Facebook</span>
-                </a>
-            </li>
-
-            <li>
-                <a href="#" class="icon brands fa-instagram">
-                    <span class="label">Instagram</span>
-                </a>
-            </li>
-        </ul>
-
-    </nav>
-
-    <!-- Main -->
-    <div id="main">
-
+						<!-- Featured Post -->
 <article class="post featured">
 
-    <header class="major">
+<header class="major">
 
-        <h2>Welcome to A Whisk Worth Taking</h2>
+<h2>
+    <a href="#">
+        Beautiful Cakes Made Just For You
+    </a>
+</h2>
 
-        <p>
-            Bespoke celebration cakes, cupcakes and sweet treats
-            made with care for birthdays, weddings and special occasions.
-        </p>
+<p>
+From elegant birthday cakes to indulgent cupcakes,
+every bake is handcrafted using quality ingredients.
+Based in the UK and creating sweet memories one cake at a time.
+</p>
 
-    </header>
+</header>
+
+<a href="#" class="image main">
+    <img src="images/cake-hero.jpg" alt="Custom Celebration Cake" />
+</a>
+
+<ul class="actions special">
+    <li>
+        <a href="#cakes" class="button large">
+            View My Cakes
+        </a>
+    </li>
+</ul>
 
 </article>
 
-<section class="posts">
+						<!-- Posts -->
+<section class="posts" id="cakes">
 
-    <article>
-        <header>
-            <h2>Birthday Cakes</h2>
-        </header>
-        <p>Custom cakes designed to match your celebration.</p>
-    </article>
+<article>
 
-    <article>
-        <header>
-            <h2>Cupcakes</h2>
-        </header>
-        <p>Beautiful cupcakes available in a range of flavours.</p>
-    </article>
+<header>
+    <h2>Birthday Cakes</h2>
+</header>
+
+<a href="#" class="image fit">
+    <img src="images/birthday-cake.jpg" alt="">
+</a>
+
+<p>
+Custom birthday cakes designed to match your theme,
+colour scheme and favourite flavours.
+</p>
+
+</article>
+
+<article>
+
+<header>
+    <h2>Wedding Cakes</h2>
+</header>
+
+<a href="#" class="image fit">
+    <img src="images/wedding-cake.jpg" alt="">
+</a>
+
+<p>
+Elegant multi-tier wedding cakes tailored to your special day.
+</p>
+
+</article>
+
+<article>
+
+<header>
+    <h2>Cupcakes</h2>
+</header>
+
+<a href="#" class="image fit">
+    <img src="images/cupcakes.jpg" alt="">
+</a>
+
+<p>
+Beautiful cupcakes available in a range of flavours and designs.
+</p>
+
+</article>
+
+<article>
+
+<header>
+    <h2>Brownies & Treat Boxes</h2>
+</header>
+
+<a href="#" class="image fit">
+    <img src="images/brownies.jpg" alt="">
+</a>
+
+<p>
+Perfect for gifts, events and a well-deserved treat.
+</p>
+
+</article>
 
 </section>
 
-    </div>
-	
-    </nav>
+						<!-- Footer -->
+							<footer>
+								<div class="pagination">
+									<!--<a href="#" class="previous">Prev</a>-->
+									<a href="#" class="page active">1</a>
+									<a href="#" class="page">2</a>
+									<a href="#" class="page">3</a>
+									<span class="extra">&hellip;</span>
+									<a href="#" class="page">8</a>
+									<a href="#" class="page">9</a>
+									<a href="#" class="page">10</a>
+									<a href="#" class="next">Next</a>
+								</div>
+							</footer>
+
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<header class="major" id="contact">
+    <h2>Request a Cake Quote</h2>
+    <p>
+        Fill in the form below and I'll get back to you with pricing and availability.
+    </p>
+</header>
+						<section>
+							<form method="POST" action="https://formspree.io/f/xoewwwjb">
+
+<div class="fields">
+
+<div class="field">
+<label for="name">Name</label>
+<input type="text" name="name" id="name" required>
+</div>
+
+<div class="field">
+<label for="email">Email</label>
+<input type="email" name="email" id="email" required>
+</div>
+
+<div class="field">
+<label for="occasion">Occasion</label>
+<select name="occasion" id="occasion">
+<option>Birthday</option>
+<option>Wedding</option>
+<option>Baby Shower</option>
+<option>Anniversary</option>
+<option>Other</option>
+</select>
+</div>
+
+<div class="field">
+<label for="servings">Number of Servings</label>
+<input type="number" name="servings" id="servings">
+</div>
+
+<div class="field">
+<label for="flavour">Cake Flavour</label>
+<input type="text" name="flavour" id="flavour">
+</div>
+
+<div class="field">
+<label for="date">Event Date</label>
+<input type="date" name="event_date" id="date">
+</div>
+
+<div class="field">
+<label for="message">Tell Me About Your Cake</label>
+<textarea name="message" id="message" rows="6"></textarea>
+</div>
+<div class="field">
+<label for="inspiration">
+Upload Inspiration Photos
+</label>
+<input type="file" name="attachment" multiple>
+</div>
+
+</div>
+
+<ul class="actions">
+<li>
+<input type="submit" value="Request a Quote">
+</li>
+</ul>
+
+</form>
+						</section>
+						<section class="split contact">
+							<section class="alt">
+								<h3>Address</h3>
+								<p>#87257<br />
+								Pettswood, Greater London</p>
+							</section>
+							<section>
+								<h3>Email</h3>
+								<p><a href="#">awhiskworthtaking@gmail.com</a></p>
+							</section>
+							<section>
+								<h3>Social</h3>
+								<ul class="icons alt">
+									<li><a href="#" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
+									<li><a href="#" class="icon brands alt fa-instagram"><span class="label">Instagram</span></a></li>
+								</ul>
+							</section>
+						</section>
+					</footer>
 
 				<!-- Copyright -->
 					<div id="copyright">
