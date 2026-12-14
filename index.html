@@ -167,26 +167,73 @@ Perfect for gifts, events and a well-deserved treat.
 
 				<!-- Footer -->
 					<footer id="footer">
+						<header class="major" id="contact">
+    <h2>Request a Cake Quote</h2>
+    <p>
+        Fill in the form below and I'll get back to you with pricing and availability.
+    </p>
+</header>
 						<section>
-							<form method="post" action="#">
-								<div class="fields">
-									<div class="field">
-										<label for="name">Name</label>
-										<input type="text" name="name" id="name" />
-									</div>
-									<div class="field">
-										<label for="email">Email</label>
-										<input type="text" name="email" id="email" />
-									</div>
-									<div class="field">
-										<label for="message">Message</label>
-										<textarea name="message" id="message" rows="3"></textarea>
-									</div>
-								</div>
-								<ul class="actions">
-									<li><input type="submit" value="Send Message" /></li>
-								</ul>
-							</form>
+							<form method="POST" action="https://formspree.io/f/xoewwwjb">
+
+<div class="fields">
+
+<div class="field">
+<label for="name">Name</label>
+<input type="text" name="name" id="name" required>
+</div>
+
+<div class="field">
+<label for="email">Email</label>
+<input type="email" name="email" id="email" required>
+</div>
+
+<div class="field">
+<label for="occasion">Occasion</label>
+<select name="occasion" id="occasion">
+<option>Birthday</option>
+<option>Wedding</option>
+<option>Baby Shower</option>
+<option>Anniversary</option>
+<option>Other</option>
+</select>
+</div>
+
+<div class="field">
+<label for="servings">Number of Servings</label>
+<input type="number" name="servings" id="servings">
+</div>
+
+<div class="field">
+<label for="flavour">Cake Flavour</label>
+<input type="text" name="flavour" id="flavour">
+</div>
+
+<div class="field">
+<label for="date">Event Date</label>
+<input type="date" name="event_date" id="date">
+</div>
+
+<div class="field">
+<label for="message">Tell Me About Your Cake</label>
+<textarea name="message" id="message" rows="6"></textarea>
+</div>
+<div class="field">
+<label for="inspiration">
+Upload Inspiration Photos
+</label>
+<input type="file" name="attachment" multiple>
+</div>
+
+</div>
+
+<ul class="actions">
+<li>
+<input type="submit" value="Request a Quote">
+</li>
+</ul>
+
+</form>
 						</section>
 						<section class="split contact">
 							<section class="alt">
@@ -195,20 +242,14 @@ Perfect for gifts, events and a well-deserved treat.
 								Pettswood, Greater London</p>
 							</section>
 							<section>
-								<h3>Phone</h3>
-								<p><a href="#">(000) 000-0000</a></p>
-							</section>
-							<section>
 								<h3>Email</h3>
-								<p><a href="#">jessireland</a></p>
+								<p><a href="#">awhiskworthtaking@gmail.com</a></p>
 							</section>
 							<section>
 								<h3>Social</h3>
 								<ul class="icons alt">
-									<li><a href="#" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
 									<li><a href="#" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
 									<li><a href="#" class="icon brands alt fa-instagram"><span class="label">Instagram</span></a></li>
-									<li><a href="#" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
 								</ul>
 							</section>
 						</section>
