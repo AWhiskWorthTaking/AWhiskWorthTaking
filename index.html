@@ -17,7 +17,7 @@
     <style>
 /* Intro section */
 #intro {
-    background: #9caf88* !important;
+    background-color: #5c4033 !important;
 }
 
 /* Intro text */
@@ -26,14 +26,9 @@
     color: white !important;
 }
 
-/* Header bar */
+/* Hide the template header banner while keeping its navigation layout hooks. */
 #header {
-    background: #ffffff !important;
-}
-
-/* Header logo */
-#header .logo {
-    color: #5c4033 !important;
+    display: none !important;
 }
         :root {
             --cake-green: #9caf88;
@@ -69,9 +64,225 @@
             color: var(--cake-pink);
         }
 
-        #intro,
         #footer {
             background-color: var(--cake-neutral);
+        }
+
+        .content-section {
+            padding: 4rem;
+            border-bottom: solid 2px #eeeeee;
+        }
+
+        .content-section header.major {
+            margin-bottom: 2rem;
+        }
+
+        .steps,
+        .testimonials,
+        .gallery-grid,
+        .faq-list {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .steps {
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        .step,
+        .testimonial,
+        .availability-box {
+            background: #ffffff;
+            border: 1px solid #eeeeee;
+            border-radius: 0.25rem;
+            padding: 1.5rem;
+        }
+
+        .step-number {
+            display: inline-block;
+            width: 2.5rem;
+            height: 2.5rem;
+            margin-bottom: 1rem;
+            border-radius: 50%;
+            background: var(--cake-green);
+            color: #ffffff;
+            font-weight: 700;
+            line-height: 2.5rem;
+            text-align: center;
+        }
+
+        .flavour-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+
+        .price-list {
+            list-style: none;
+            margin: 0 0 1.5rem;
+            padding: 0;
+        }
+
+        .price-list li {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto auto;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .price-list strong {
+            flex-shrink: 0;
+            color: var(--cake-brown);
+        }
+
+        .delivery-bands {
+            list-style: none;
+            margin: 0 0 1.5rem;
+            padding: 0;
+        }
+
+        .delivery-bands li {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .delivery-bands strong {
+            flex-shrink: 0;
+            color: var(--cake-brown);
+        }
+
+        .cart-items {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .cart-items li {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .cart-item-controls,
+        .cart-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .cart-item-controls button,
+        .cart-actions button {
+            min-width: 2.5rem;
+            padding: 0 0.75rem;
+        }
+
+        .cart-total {
+            margin: 1rem 0;
+            color: var(--cake-brown);
+            font-size: 1.1rem;
+        }
+
+        .cart-status {
+            margin: 0.75rem 0 0;
+        }
+
+        .topping-options {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.75rem;
+            margin: 1.5rem 0;
+            padding: 1.25rem;
+            border: 1px solid #eeeeee;
+        }
+
+        .decoration-options {
+            margin: 1.5rem 0;
+            padding-top: 1rem;
+            border-top: 1px solid #eeeeee;
+        }
+
+        .topping-options legend {
+            padding: 0 0.5rem;
+            color: var(--cake-brown);
+            font-weight: 700;
+        }
+
+        .cupcake-only[hidden] {
+            display: none !important;
+        }
+
+        .testimonials {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .testimonial p:last-child {
+            margin-bottom: 0;
+            color: var(--cake-brown);
+            font-weight: 700;
+        }
+
+        .gallery-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .gallery-grid .image {
+            margin: 0;
+        }
+
+        .faq-list details {
+            border: 1px solid #eeeeee;
+            background: #ffffff;
+            padding: 1rem 1.25rem;
+        }
+
+        .faq-list summary {
+            cursor: pointer;
+            color: var(--cake-brown);
+            font-weight: 700;
+        }
+
+        .faq-list details p {
+            margin: 1rem 0 0;
+        }
+
+        @media screen and (max-width: 736px) {
+            .content-section {
+                padding: 2rem;
+            }
+
+            .price-list li {
+                grid-template-columns: minmax(0, 1fr) auto;
+                gap: 0.75rem;
+            }
+
+            .price-list li .add-to-basket {
+                grid-column: 1 / -1;
+            }
+
+            .cart-items li {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .topping-options {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .steps,
+            .testimonials,
+            .gallery-grid,
+            .flavour-grid {
+                grid-template-columns: 1fr;
+            }
         }
 
     </style>
@@ -102,7 +313,6 @@
 
 				<!-- Header -->
 					<header id="header">
-						<a href="index.html" class="logo">A Whisk Worth Taking</a>
 					</header>
 
 				<!-- Nav -->
@@ -110,6 +320,10 @@
 						<ul class="links">
     <li class="active"><a href="index.html">Home</a></li>
     <li><a href="#cakes">My Cakes</a></li>
+    <li><a href="#process">How It Works</a></li>
+    <li><a href="#flavours">Flavours & Pricing</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#faq">FAQ</a></li>
     <li><a href="#contact">Contact</a></li>
     </ul>
 					</nav>
@@ -136,8 +350,8 @@ Based in the UK and creating sweet memories one cake at a time.
 
 </header>
 
-<a href="#" class="image main">
-    <img src="images/cake-hero.jpg" alt="Custom Celebration Cake" />
+<a href="images/pic01.jpg" class="image main" target="_blank" rel="noopener">
+    <img src="images/pic01.jpg" alt="Custom Celebration Cake" />
 </a>
 
 <ul class="actions special">
@@ -159,8 +373,8 @@ Based in the UK and creating sweet memories one cake at a time.
     <h2>Birthday Cakes</h2>
 </header>
 
-<a href="#" class="image fit">
-    <img src="images/birthday-cake.jpg" alt="">
+<a href="images/pic02.jpg" class="image fit" target="_blank" rel="noopener">
+    <img src="images/pic02.jpg" alt="Birthday cake">
 </a>
 
 <p>
@@ -176,8 +390,8 @@ colour scheme and favourite flavours.
     <h2>Wedding Cakes</h2>
 </header>
 
-<a href="#" class="image fit">
-    <img src="images/wedding-cake.jpg" alt="">
+<a href="images/pic03.jpg" class="image fit" target="_blank" rel="noopener">
+    <img src="images/pic03.jpg" alt="Wedding cake">
 </a>
 
 <p>
@@ -192,8 +406,8 @@ Elegant multi-tier wedding cakes tailored to your special day.
     <h2>Cupcakes</h2>
 </header>
 
-<a href="#" class="image fit">
-    <img src="images/cupcakes.jpg" alt="">
+<a href="images/pic04.jpg" class="image fit" target="_blank" rel="noopener">
+    <img src="images/pic04.jpg" alt="Cupcakes">
 </a>
 
 <p>
@@ -202,38 +416,348 @@ Beautiful cupcakes available in a range of flavours and designs.
 
 </article>
 
-<article>
-
-<header>
-    <h2>Brownies & Treat Boxes</h2>
-</header>
-
-<a href="#" class="image fit">
-    <img src="images/brownies.jpg" alt="">
-</a>
-
-<p>
-Perfect for gifts, events and a well-deserved treat.
-</p>
-
-</article>
-
 </section>
 
-						<!-- Footer -->
-							<footer>
-								<div class="pagination">
-									<!--<a href="#" class="previous">Prev</a>-->
-									<a href="#" class="page active">1</a>
-									<a href="#" class="page">2</a>
-									<a href="#" class="page">3</a>
-									<span class="extra">&hellip;</span>
-									<a href="#" class="page">8</a>
-									<a href="#" class="page">9</a>
-									<a href="#" class="page">10</a>
-									<a href="#" class="next">Next</a>
+						<!-- How It Works -->
+						<section class="content-section" id="process">
+							<header class="major">
+								<h2>How It Works</h2>
+								<p>From your first idea to the final slice.</p>
+							</header>
+							<div class="steps">
+								<div class="step">
+									<span class="step-number">1</span>
+									<h3>Enquire</h3>
+									<p>Share your occasion, date, servings and inspiration photos.</p>
 								</div>
-							</footer>
+								<div class="step">
+									<span class="step-number">2</span>
+									<h3>Choose</h3>
+									<p>Select your flavour, colours and design details with me.</p>
+								</div>
+								<div class="step">
+									<span class="step-number">3</span>
+									<h3>Confirm</h3>
+									<p>For larger orders, pay a 50% non-refundable deposit to secure your date. The remaining balance is due four days before collection.</p>
+								</div>
+								<div class="step">
+									<span class="step-number">4</span>
+									<h3>Celebrate</h3>
+									<p>Collect or arrange delivery and enjoy your handmade cake.</p>
+								</div>
+							</div>
+						</section>
+
+						<!-- Flavours and Pricing -->
+						<section class="content-section" id="flavours">
+							<header class="major">
+								<h2>Flavours & Pricing</h2>
+								<p>Choose a favourite flavour and a design that feels uniquely yours.</p>
+							</header>
+							<div class="flavour-grid">
+								<div>
+									<h3>Popular Flavours</h3>
+									<ul>
+										<li>Vanilla sponge with vanilla buttercream</li>
+										<li>Chocolate sponge with chocolate ganache</li>
+										<li>Red velvet with vanilla cream cheese frosting</li>
+										<li>Lemon sponge with lemon curd</li>
+										<li>Seasonal and custom flavours available</li>
+									</ul>
+								</div>
+								<div class="availability-box">
+									<h3>Menu & Starting Prices</h3>
+									<ul class="price-list">
+										<li>
+											<span>Single-tier cakes (6-inch / 8-inch)</span>
+											<strong>£14 / £18</strong>
+											<button type="button" class="button small open-cake-builder" data-order-type="single">Customize</button>
+										</li>
+										<li>
+											<span>Two-tier cakes (6+8-inch / 8+10-inch)</span>
+											<strong>£45 / £65</strong>
+											<button type="button" class="button small open-cake-builder" data-order-type="tiered">Customize</button>
+										</li>
+										<li>
+											<span>Cupcakes (6 / 12)</span>
+											<strong>£8 / £15</strong>
+											<button type="button" class="button small open-cake-builder" data-order-type="cupcakes">Customize</button>
+										</li>
+										<li>
+											<span>Peppermint Crisp tart</span>
+											<strong>From £15 per tart</strong>
+											<button type="button" class="button small add-to-basket" data-product="peppermint-tart">Add to basket</button>
+										</li>
+										<li><span>Wedding cakes</span><strong>By quotation</strong></li>
+									</ul>
+									<p>Choose a cake size or cupcake box to customize it. Wedding cakes remain quote-only.</p>
+									<div class="availability-box" id="shopping-basket" aria-labelledby="basket-title">
+										<h3 id="basket-title">Your Basket <span id="basket-count">(0)</span></h3>
+										<p id="basket-empty">Your basket is empty.</p>
+										<ul class="cart-items" id="basket-items" aria-live="polite"></ul>
+										<p class="cart-total" id="basket-total" hidden></p>
+										<p>Online payment is not available yet. Continue to the enquiry form to request confirmation of your order and total.</p>
+										<div class="cart-actions">
+											<button type="button" class="button small" id="clear-basket" disabled>Clear basket</button>
+											<button type="button" class="button small" id="continue-to-enquiry" disabled>Continue to enquiry</button>
+										</div>
+										<p class="cart-status" id="basket-status" role="status" aria-live="polite"></p>
+									</div>
+								</div>
+							</div>
+						</section>
+
+						<!-- Cake Customizer -->
+						<section class="content-section" id="cake-builder">
+							<header class="major">
+								<h2>Build Your Cake</h2>
+								<p>Choose a size, flavour, frosting and toppings to see an estimated price.</p>
+							</header>
+							<div class="availability-box">
+								<div class="fields">
+									<div class="field">
+										<label for="builder-order-type">What would you like?</label>
+										<select id="builder-order-type">
+											<option value="single">Single-tier cake</option>
+											<option value="tiered">Two-tier cake</option>
+											<option value="cupcakes">Cupcakes</option>
+										</select>
+									</div>
+									<div class="field">
+										<label for="builder-size">Size / box</label>
+										<select id="builder-size"></select>
+									</div>
+									<div class="field">
+										<label for="builder-flavour">Base flavour</label>
+										<select id="builder-flavour">
+											<option>Chocolate</option>
+											<option>Vanilla</option>
+											<option>Lemon</option>
+											<option>Carrot</option>
+											<option>Red velvet</option>
+										</select>
+									</div>
+									<div class="field cupcake-only" hidden>
+										<label for="builder-second-flavour">Second cupcake flavour (optional)</label>
+										<select id="builder-second-flavour">
+											<option value="">No second flavour</option>
+											<option>Chocolate</option>
+											<option>Vanilla</option>
+											<option>Lemon</option>
+											<option>Carrot</option>
+											<option>Red velvet</option>
+										</select>
+									</div>
+									<div class="field">
+										<label for="builder-frosting">Frosting</label>
+										<select id="builder-frosting">
+											<option value="Chocolate">Chocolate</option>
+											<option value="Vanilla">Vanilla</option>
+											<option value="Lemon">Lemon</option>
+											<option value="Plain cream cheese">Plain cream cheese</option>
+											<option value="Cream cheese with nuts and cinnamon">Cream cheese with nuts and cinnamon</option>
+											<option value="Coffee">Coffee</option>
+											<option value="Chocolate ganache">Chocolate ganache (+£1)</option>
+										</select>
+									</div>
+									<div class="field cupcake-only" hidden>
+										<label for="builder-second-frosting">Second cupcake frosting (optional)</label>
+										<select id="builder-second-frosting">
+											<option value="">No second frosting</option>
+											<option value="Chocolate">Chocolate</option>
+											<option value="Vanilla">Vanilla</option>
+											<option value="Lemon">Lemon</option>
+											<option value="Plain cream cheese">Plain cream cheese</option>
+											<option value="Cream cheese with nuts and cinnamon">Cream cheese with nuts and cinnamon</option>
+											<option value="Coffee">Coffee</option>
+											<option value="Chocolate ganache">Chocolate ganache (+£1)</option>
+										</select>
+									</div>
+									<div class="field">
+										<label for="builder-filling-request">Filling request (optional)</label>
+										<input type="text" id="builder-filling-request" placeholder="Separate filling options and prices coming soon">
+									</div>
+								</div>
+								<fieldset class="topping-options">
+									<legend>Toppings (£1 per selected topping)</legend>
+									<div class="topping-choice">
+										<input type="checkbox" id="topping-sprinkles" name="builder-topping" value="Sprinkles">
+										<label for="topping-sprinkles">Sprinkles</label>
+									</div>
+									<div class="topping-choice">
+										<input type="checkbox" id="topping-chocolate-buttons" name="builder-topping" value="Chocolate buttons">
+										<label for="topping-chocolate-buttons">Chocolate buttons</label>
+									</div>
+									<div class="topping-choice">
+										<input type="checkbox" id="topping-chocolate-shavings" name="builder-topping" value="Chocolate shavings">
+										<label for="topping-chocolate-shavings">Chocolate shavings</label>
+									</div>
+									<div class="topping-choice">
+										<input type="checkbox" id="topping-chocolate-drizzle" name="builder-topping" value="Chocolate drizzle">
+										<label for="topping-chocolate-drizzle">Chocolate drizzle</label>
+									</div>
+									<div class="topping-choice">
+										<input type="checkbox" id="topping-strawberries" name="builder-topping" value="Strawberries">
+										<label for="topping-strawberries">Strawberries</label>
+									</div>
+									<div class="topping-choice">
+										<input type="checkbox" id="topping-mixed-berries" name="builder-topping" value="Mixed berries">
+										<label for="topping-mixed-berries">Mixed berries</label>
+									</div>
+									<div class="topping-choice">
+										<input type="checkbox" id="topping-biscuit-pieces" name="builder-topping" value="Biscuit pieces">
+										<label for="topping-biscuit-pieces">Biscuit pieces</label>
+									</div>
+									<div class="topping-choice">
+										<input type="checkbox" id="topping-mini-marshmallows" name="builder-topping" value="Mini marshmallows">
+										<label for="topping-mini-marshmallows">Mini marshmallows</label>
+									</div>
+									<div class="topping-choice">
+										<input type="checkbox" id="topping-chopped-nuts" name="builder-topping" value="Chopped nuts">
+										<label for="topping-chopped-nuts">Chopped nuts</label>
+									</div>
+								</fieldset>
+								<div class="decoration-options">
+									<h3>Candles & Decorations</h3>
+									<div class="fields">
+										<div class="field">
+											<div class="topping-choice">
+												<input type="checkbox" id="builder-add-candle-sets">
+												<label for="builder-add-candle-sets">Add regular candles (£2 per set of 6)</label>
+											</div>
+										</div>
+										<div class="field" id="builder-candle-sets-field" hidden>
+											<label for="builder-candle-sets">Number of sets (6 candles each)</label>
+											<input type="number" id="builder-candle-sets" min="1" max="20" step="1" value="1" disabled>
+										</div>
+										<div class="field">
+											<div class="topping-choice">
+												<input type="checkbox" id="builder-add-number-candles">
+												<label for="builder-add-number-candles">Add number-shaped candles (£1.50 per digit)</label>
+											</div>
+										</div>
+										<div class="field" id="builder-number-candle-digits-field" hidden>
+											<label for="builder-number-candles">Which number(s)?</label>
+											<input type="text" id="builder-number-candles" placeholder="Enter digits, e.g. 1 and 8" disabled>
+										</div>
+										<div class="field">
+											<label for="builder-candles">Other candle details (optional)</label>
+											<input type="text" id="builder-candles" placeholder="e.g. a colour or style request">
+										</div>
+										<div class="field">
+											<label for="builder-decorations">Extra decorations (optional)</label>
+											<textarea id="builder-decorations" rows="3" placeholder="Describe the decoration or theme you have in mind"></textarea>
+										</div>
+									</div>
+									<p>Regular candles are estimated at £2 for every 6. Number-shaped candles are optional at £1.50 per digit. Custom candle details and extra decorations will be confirmed with your quote.</p>
+								</div>
+								<p class="cart-total" id="builder-estimate" aria-live="polite"></p>
+								<p>Prices include one base flavour and frosting. Chocolate ganache adds £1 per cake or box. Each selected topping adds £1. Separate filling options are not priced yet; any filling request will need confirmation and may change the total.</p>
+								<p><strong>Allergen notice:</strong> We work with nuts, wheat, milk, eggs, soya and other allergens. Please include any allergies in your enquiry so ingredients and suitability can be discussed before ordering.</p>
+								<div class="cart-actions">
+									<button type="button" class="button" id="add-custom-order">Add customized order to basket</button>
+								</div>
+								<p class="cart-status" id="builder-status" role="status" aria-live="polite"></p>
+							</div>
+						</section>
+
+						<!-- Testimonials -->
+						<section class="content-section" id="testimonials">
+							<header class="major">
+								<h2>Kind Words</h2>
+								<p>Customer feedback from recent celebrations.</p>
+							</header>
+							<div class="testimonials">
+								<blockquote class="testimonial">
+									<p>“Our birthday cake looked beautiful and tasted incredible. Every detail matched the theme perfectly.”</p>
+									<p>- Happy Birthday Customer</p>
+								</blockquote>
+								<blockquote class="testimonial">
+									<p>“Such a lovely experience from the first enquiry to collection. I would happily recommend A Whisk Worth Taking.”</p>
+									<p>- Local Customer</p>
+								</blockquote>
+								<blockquote class="testimonial">
+									<p>“The cupcakes were a huge hit with everyone. They were delicious and beautifully presented.”</p>
+									<p>- Cupcake Customer</p>
+								</blockquote>
+							</div>
+						</section>
+
+						<!-- Instagram Gallery -->
+						<section class="content-section" id="gallery">
+							<header class="major">
+								<h2>Recent Creations</h2>
+								<p>A selection of cake inspiration from the gallery.</p>
+							</header>
+							<div class="gallery-grid">
+								<a href="images/pic05.jpg" class="image fit" target="_blank" rel="noopener">
+									<img src="images/pic05.jpg" alt="Recent cake creation">
+								</a>
+								<a href="images/pic06.jpg" class="image fit" target="_blank" rel="noopener">
+									<img src="images/pic06.jpg" alt="Recent celebration cake">
+								</a>
+								<a href="images/pic07.jpg" class="image fit" target="_blank" rel="noopener">
+									<img src="images/pic07.jpg" alt="Recent bespoke bakes">
+								</a>
+							</div>
+							<ul class="actions special">
+								<li><a href="#" class="button" aria-label="Visit A Whisk Worth Taking on Instagram">Follow on Instagram</a></li>
+							</ul>
+						</section>
+
+						<!-- Availability -->
+						<section class="content-section" id="availability">
+							<header class="major">
+								<h2>Lead Times & Availability</h2>
+								<p>Plan ahead to give your celebration the time it deserves.</p>
+							</header>
+							<div class="availability-box">
+								<p><strong>Standard cakes:</strong> please enquire at least 7 days in advance.</p>
+								<p><strong>Wedding cakes and detailed designs:</strong> 4 to 8 weeks' notice is recommended.</p>
+								<p><strong>Collection:</strong> Pettswood, Greater London.</p>
+								<h3>Delivery Fees from Petts Wood</h3>
+								<ul class="delivery-bands">
+									<li><span>Up to 3 miles driving distance</span><strong>£3</strong></li>
+									<li><span>Over 3 to 7 miles</span><strong>£6</strong></li>
+									<li><span>Over 7 to 12 miles</span><strong>£10</strong></li>
+									<li><span>Over 12 miles</span><strong>By quote</strong></li>
+								</ul>
+								<p>Delivery is available. Please provide your postcode so the driving-distance band and fee can be confirmed.</p>
+							</div>
+						</section>
+
+						<!-- FAQ -->
+						<section class="content-section" id="faq">
+							<header class="major">
+								<h2>Frequently Asked Questions</h2>
+							</header>
+							<div class="faq-list">
+								<details>
+									<summary>Do you cater for allergens or dietary requirements?</summary>
+									<p>We work with nuts, wheat, milk, eggs, soya and other allergens. Please list any allergies in your enquiry so ingredient information and whether the order can be accommodated can be confirmed before booking.</p>
+								</details>
+								<details>
+									<summary>Do you offer gluten-free or vegan cakes?</summary>
+									<p>No. Vegan and gluten-free cakes are not currently offered.</p>
+								</details>
+								<details>
+									<summary>Can I provide my own cake toppers or decorations?</summary>
+									<p>Yes, customer-supplied toppers can often be incorporated. Please send details before the design is confirmed.</p>
+								</details>
+								<details>
+									<summary>How do I pay and secure my date?</summary>
+									<p>For larger orders, a 50% non-refundable deposit is required to secure the booking and is retained if the order is cancelled. The remaining balance is due four days before the collection date.</p>
+								</details>
+								<details>
+									<summary>What is the cancellation policy?</summary>
+									<p>Small orders cancelled three or more days before the collection date receive a full refund. If cancelled less than three days before collection, 50% of the order total is non-refundable. For larger orders, the 50% non-refundable deposit is retained if the order is cancelled.</p>
+								</details>
+								<details>
+									<summary>Do you deliver?</summary>
+									<p>Yes. Delivery fees are based on driving distance from Petts Wood: up to 3 miles £3; over 3 to 7 miles £6; over 7 to 12 miles £10. Distances over 12 miles are quoted individually. Include your postcode so the fee can be confirmed. Collection is also available from Pettswood, Greater London, by arrangement.</p>
+								</details>
+							</div>
+						</section>
 
 					</div>
 
@@ -287,6 +811,20 @@ Perfect for gifts, events and a well-deserved treat.
 </div>
 
 <div class="field">
+<label for="fulfilment">Collection or delivery</label>
+<select name="fulfilment" id="fulfilment">
+<option value="collection">Collection from Pettswood</option>
+<option value="delivery">Delivery</option>
+</select>
+</div>
+
+<div class="field">
+<label for="delivery-postcode">Delivery postcode (required for delivery)</label>
+<input type="text" name="delivery_postcode" id="delivery-postcode" autocomplete="postal-code" placeholder="Enter delivery postcode">
+<p>Fees are based on driving distance from Petts Wood: up to 3 miles £3, over 3 to 7 miles £6, over 7 to 12 miles £10; farther away by quote.</p>
+</div>
+
+<div class="field">
 <label for="message">Tell Me About Your Cake</label>
 <textarea name="message" id="message" rows="6"></textarea>
 </div>
@@ -309,13 +847,14 @@ Upload Inspiration Photos
 						</section>
 						<section class="split contact">
 							<section class="alt">
-								<h3>Address</h3>
-								<p>#87257<br />
-								Pettswood, Greater London</p>
+								<h3>Collection & Service Area</h3>
+								<p>Pettswood<br />
+								Greater London<br />
+								Delivery from £3; fee depends on distance</p>
 							</section>
 							<section>
 								<h3>Email</h3>
-								<p><a href="#">awhiskworthtaking@gmail.com</a></p>
+								<p><a href="mailto:awhiskworthtaking@gmail.com">awhiskworthtaking@gmail.com</a></p>
 							</section>
 							<section>
 								<h3>Social</h3>
@@ -323,6 +862,11 @@ Upload Inspiration Photos
 									<li><a href="#" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
 									<li><a href="#" class="icon brands alt fa-instagram"><span class="label">Instagram</span></a></li>
 								</ul>
+							</section>
+							<section>
+								<h3>Enquiries</h3>
+								<p>Monday - Saturday<br />
+								By appointment</p>
 							</section>
 						</section>
 					</footer>
@@ -345,6 +889,509 @@ Upload Inspiration Photos
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script>
+				(function () {
+					"use strict";
+
+					var products = {
+						"peppermint-tart": { name: "Peppermint Crisp tart (starting price)", price: 15 }
+					};
+				var legacyProducts = {
+					cake: { name: "Celebration cake (previous starting estimate)", price: 20 },
+					cupcakes: { name: "Cupcakes (previous box estimate)", price: 15 }
+				};
+					var storageKey = "awwt-shopping-basket";
+				var basket = [];
+				var customItemSequence = 0;
+					var itemList = document.getElementById("basket-items");
+					var emptyMessage = document.getElementById("basket-empty");
+					var totalElement = document.getElementById("basket-total");
+					var countElement = document.getElementById("basket-count");
+					var statusElement = document.getElementById("basket-status");
+					var clearButton = document.getElementById("clear-basket");
+					var enquiryButton = document.getElementById("continue-to-enquiry");
+				var builderOrderType = document.getElementById("builder-order-type");
+				var builderSize = document.getElementById("builder-size");
+				var builderEstimate = document.getElementById("builder-estimate");
+				var builderStatus = document.getElementById("builder-status");
+				var fulfilmentChoice = document.getElementById("fulfilment");
+				var deliveryPostcode = document.getElementById("delivery-postcode");
+				var cakePrices = {
+					single: [
+						{ label: '6-inch base', price: 14 },
+						{ label: '8-inch base', price: 18 }
+					],
+					tiered: [
+						{ label: '6-inch and 8-inch bases', price: 45 },
+						{ label: '8-inch and 10-inch bases', price: 65 }
+					],
+					cupcakes: [
+						{ label: 'Box of 6', price: 8 },
+						{ label: 'Box of 12', price: 15 }
+					]
+				};
+
+					function setStatus(message) {
+						statusElement.textContent = message;
+					}
+
+				function setBuilderStatus(message) {
+					builderStatus.textContent = message;
+				}
+
+				function updateDeliveryPostcodeRequirement() {
+					deliveryPostcode.required = fulfilmentChoice.value === "delivery";
+				}
+
+					function formatPrice(amount) {
+						return new Intl.NumberFormat("en-GB", {
+							style: "currency",
+							currency: "GBP"
+						}).format(amount);
+					}
+
+					function saveBasket() {
+						try {
+							localStorage.setItem(storageKey, JSON.stringify(basket));
+							return true;
+						} catch (error) {
+							setStatus("Your basket is available for this visit, but could not be saved in this browser.");
+							return false;
+						}
+					}
+
+					function loadBasket() {
+						try {
+							var saved = localStorage.getItem(storageKey);
+							var parsed = saved ? JSON.parse(saved) : [];
+							var validBasket = [];
+
+							if (Array.isArray(parsed)) {
+								parsed.forEach(function (item) {
+									if (item &&
+										typeof item.id === "string" &&
+										typeof item.name === "string" &&
+										Number.isFinite(item.price) &&
+										item.price >= 0 &&
+										Number.isInteger(item.quantity) &&
+										item.quantity > 0 &&
+										item.quantity <= 99) {
+										validBasket.push({
+											id: item.id,
+											name: item.name,
+											price: item.price,
+											quantity: item.quantity,
+											details: typeof item.details === "string" ? item.details : ""
+										});
+									}
+								});
+								return validBasket;
+							}
+
+							if (!parsed || typeof parsed !== "object") {
+								throw new Error("Saved basket data is invalid.");
+							}
+
+							Object.keys(legacyProducts).concat(Object.keys(products)).forEach(function (productId) {
+								var oldProduct = legacyProducts[productId] || products[productId];
+								var quantity = parsed[productId];
+								if (Number.isInteger(quantity) && quantity > 0 && quantity <= 99) {
+									validBasket.push({
+										id: productId,
+										name: oldProduct.name,
+										price: oldProduct.price,
+										quantity: quantity,
+										details: ""
+									});
+								}
+							});
+
+							return validBasket;
+						} catch (error) {
+							setStatus("A saved basket could not be loaded, so a new basket has been started.");
+							return [];
+						}
+					}
+
+					function renderBasket() {
+						var itemCount = 0;
+						var subtotal = 0;
+						itemList.textContent = "";
+
+						basket.forEach(function (item) {
+							itemCount += item.quantity;
+							subtotal += item.price * item.quantity;
+
+							var row = document.createElement("li");
+							var itemInfo = document.createElement("div");
+							var itemName = document.createElement("span");
+							itemName.textContent = item.name + " × " + item.quantity + " — " + formatPrice(item.price * item.quantity);
+							itemInfo.appendChild(itemName);
+							if (item.details) {
+								var itemDetails = document.createElement("small");
+								itemDetails.className = "cart-item-details";
+								itemDetails.textContent = item.details;
+								itemInfo.appendChild(itemDetails);
+							}
+							row.appendChild(itemInfo);
+
+							var controls = document.createElement("div");
+							controls.className = "cart-item-controls";
+
+							[
+								{ label: "−", action: "decrease", description: "Remove one " + item.name },
+								{ label: "+", action: "increase", description: "Add one " + item.name },
+								{ label: "Remove", action: "remove", description: "Remove " + item.name + " from basket" }
+							].forEach(function (control) {
+								var button = document.createElement("button");
+								button.type = "button";
+								button.className = "button small";
+								button.textContent = control.label;
+								button.setAttribute("aria-label", control.description);
+								button.dataset.itemId = item.id;
+								button.dataset.action = control.action;
+								controls.appendChild(button);
+							});
+
+							row.appendChild(controls);
+							itemList.appendChild(row);
+						});
+
+						var hasItems = itemCount > 0;
+						countElement.textContent = "(" + itemCount + ")";
+						emptyMessage.hidden = hasItems;
+						totalElement.hidden = !hasItems;
+						totalElement.textContent = "Starting estimate: " + formatPrice(subtotal);
+						clearButton.disabled = !hasItems;
+						enquiryButton.disabled = !hasItems;
+					}
+
+					document.querySelectorAll(".add-to-basket").forEach(function (button) {
+						button.addEventListener("click", function () {
+							var productId = button.dataset.product;
+							var product = products[productId];
+							if (!product) {
+								setStatus("This item is not available to add to the basket.");
+								return;
+							}
+							var item = basket.find(function (basketItem) {
+								return basketItem.id === productId;
+							});
+							if (item) {
+								item.quantity = Math.min(item.quantity + 1, 99);
+							} else {
+								basket.push({
+									id: productId,
+									name: product.name,
+									price: product.price,
+									quantity: 1,
+									details: "Final price to be confirmed."
+								});
+							}
+							var saved = saveBasket();
+							renderBasket();
+							if (saved) {
+								setStatus(products[productId].name + " added to your basket.");
+							}
+						});
+					});
+
+					itemList.addEventListener("click", function (event) {
+						var button = event.target.closest("button[data-action]");
+						if (!button) {
+							return;
+						}
+
+						var itemId = button.dataset.itemId;
+						var action = button.dataset.action;
+						var itemIndex = basket.findIndex(function (basketItem) {
+							return basketItem.id === itemId;
+						});
+						if (itemIndex < 0) {
+							return;
+						}
+						var item = basket[itemIndex];
+
+						if (action === "increase") {
+							item.quantity = Math.min(item.quantity + 1, 99);
+						} else if (action === "decrease") {
+							item.quantity -= 1;
+							if (item.quantity < 1) {
+								basket.splice(itemIndex, 1);
+							}
+						} else if (action === "remove") {
+							basket.splice(itemIndex, 1);
+						}
+
+						var saved = saveBasket();
+						renderBasket();
+						if (saved) {
+							setStatus("Your basket has been updated.");
+						}
+					});
+
+					clearButton.addEventListener("click", function () {
+						basket = [];
+						var saved = saveBasket();
+						renderBasket();
+						if (saved) {
+							setStatus("Your basket has been cleared.");
+						}
+					});
+
+					enquiryButton.addEventListener("click", function () {
+						var messageField = document.getElementById("message");
+						var orderLines = ["Basket enquiry (estimated prices; no online payment collected):"];
+						var subtotal = 0;
+
+						basket.forEach(function (item) {
+							var lineTotal = item.price * item.quantity;
+							subtotal += lineTotal;
+							orderLines.push("- " + item.name + " × " + item.quantity + ": " + formatPrice(lineTotal));
+							if (item.details) {
+								orderLines.push("  Options: " + item.details);
+							}
+						});
+
+						orderLines.push("Estimated subtotal: " + formatPrice(subtotal));
+						orderLines.push("Please confirm final pricing, availability and collection or delivery details. Any filling request is not included in the estimate.");
+						var existingMessage = messageField.value.trim();
+						var previousBasket = existingMessage.indexOf("Basket enquiry (estimated prices; no online payment collected):");
+						if (previousBasket !== -1) {
+							existingMessage = existingMessage.slice(0, previousBasket).trim();
+						}
+						messageField.value = [existingMessage, orderLines.join("\n")].filter(Boolean).join("\n\n");
+						document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+						messageField.focus();
+						setStatus("Basket details added to the enquiry form. Review them and submit the form to request confirmation.");
+					});
+
+					function updateBuilderSizeOptions() {
+						var orderType = builderOrderType.value;
+						var options = cakePrices[orderType];
+						builderSize.textContent = "";
+						options.forEach(function (size, index) {
+							var option = document.createElement("option");
+							option.value = String(index);
+							option.textContent = size.label + " — " + formatPrice(size.price);
+							option.dataset.price = String(size.price);
+							builderSize.appendChild(option);
+						});
+
+						document.querySelectorAll(".cupcake-only").forEach(function (field) {
+							field.hidden = orderType !== "cupcakes";
+						});
+						updateBuilderEstimate();
+					}
+
+					function updateBuilderEstimate() {
+						var selectedSize = builderSize.options[builderSize.selectedIndex];
+						if (!selectedSize) {
+							return;
+						}
+
+						var basePrice = Number(selectedSize.dataset.price);
+						var candleSets = getCandleSetCount();
+						var candlePrice = candleSets * 2;
+						var addNumberCandles = document.getElementById("builder-add-number-candles").checked;
+						var numberCandleRequest = addNumberCandles ?
+							document.getElementById("builder-number-candles").value.trim() : "";
+						var numberCandleCount = getNumberCandleCount(numberCandleRequest);
+						var numberCandlePrice = numberCandleCount * 1.5;
+						var toppings = Array.prototype.slice.call(
+							document.querySelectorAll('input[name="builder-topping"]:checked')
+						).map(function (input) {
+							return input.value;
+						});
+						var selectedFrostings = [document.getElementById("builder-frosting").value];
+						if (builderOrderType.value === "cupcakes") {
+							var secondFrosting = document.getElementById("builder-second-frosting").value;
+							if (secondFrosting) {
+								selectedFrostings.push(secondFrosting);
+							}
+						}
+						var includesGanache = selectedFrostings.indexOf("Chocolate ganache") !== -1;
+						var estimate = basePrice + toppings.length + (includesGanache ? 1 : 0) + candlePrice + numberCandlePrice;
+						var breakdown = ["Estimated price: " + formatPrice(estimate)];
+						if (includesGanache) {
+							breakdown.push("includes £1 ganache");
+						}
+						if (toppings.length) {
+							breakdown.push("includes " + formatPrice(toppings.length) + " for toppings");
+						}
+						if (candlePrice) {
+							breakdown.push("includes " + formatPrice(candlePrice) + " for " + (candleSets * 6) + " candles");
+						}
+						if (numberCandleCount) {
+							breakdown.push("includes " + formatPrice(numberCandlePrice) + " for " + numberCandleCount + " number-shaped candle(s)");
+						} else if (addNumberCandles) {
+							breakdown.push("enter digits to estimate number-shaped candles");
+						}
+						if (document.getElementById("builder-filling-request").value.trim()) {
+							breakdown.push("filling request not included");
+						}
+						if (document.getElementById("builder-candles").value.trim()) {
+							breakdown.push("custom candle details may change price");
+						}
+						if (document.getElementById("builder-decorations").value.trim()) {
+							breakdown.push("decorations not included");
+						}
+						builderEstimate.textContent = breakdown.join(" · ");
+					}
+
+					function getCandleSetCount() {
+						var value = Number(document.getElementById("builder-candle-sets").value);
+						return document.getElementById("builder-add-candle-sets").checked &&
+							Number.isInteger(value) && value >= 1 && value <= 20 ? value : 0;
+					}
+
+					function getNumberCandleCount(request) {
+						var digits = request.match(/\d/g);
+						return digits ? digits.length : 0;
+					}
+
+					function updateNumberCandleOptions() {
+						var enabled = document.getElementById("builder-add-number-candles").checked;
+						var digitsField = document.getElementById("builder-number-candle-digits-field");
+						var digitsInput = document.getElementById("builder-number-candles");
+						digitsField.hidden = !enabled;
+						digitsInput.disabled = !enabled;
+						if (!enabled) {
+							digitsInput.value = "";
+						}
+						updateBuilderEstimate();
+					}
+
+					function updateCandleSetOptions() {
+						var enabled = document.getElementById("builder-add-candle-sets").checked;
+						var countField = document.getElementById("builder-candle-sets-field");
+						var countInput = document.getElementById("builder-candle-sets");
+						countField.hidden = !enabled;
+						countInput.disabled = !enabled;
+						if (!enabled) {
+							countInput.value = "1";
+						}
+						updateBuilderEstimate();
+					}
+
+					document.querySelectorAll(".open-cake-builder").forEach(function (button) {
+						button.addEventListener("click", function () {
+							builderOrderType.value = button.dataset.orderType;
+							updateBuilderSizeOptions();
+							document.getElementById("cake-builder").scrollIntoView({ behavior: "smooth" });
+							builderOrderType.focus();
+						});
+					});
+
+					builderOrderType.addEventListener("change", updateBuilderSizeOptions);
+					document.getElementById("cake-builder").addEventListener("change", updateBuilderEstimate);
+					document.getElementById("builder-filling-request").addEventListener("input", updateBuilderEstimate);
+					document.getElementById("builder-candle-sets").addEventListener("input", updateBuilderEstimate);
+					document.getElementById("builder-add-candle-sets").addEventListener("change", updateCandleSetOptions);
+					document.getElementById("builder-number-candles").addEventListener("input", updateBuilderEstimate);
+					document.getElementById("builder-add-number-candles").addEventListener("change", updateNumberCandleOptions);
+					document.getElementById("builder-candles").addEventListener("input", updateBuilderEstimate);
+					document.getElementById("builder-decorations").addEventListener("input", updateBuilderEstimate);
+					fulfilmentChoice.addEventListener("change", updateDeliveryPostcodeRequirement);
+
+					document.getElementById("add-custom-order").addEventListener("click", function () {
+						var orderType = builderOrderType.value;
+						var selectedSize = builderSize.options[builderSize.selectedIndex];
+						var basePrice = Number(selectedSize.dataset.price);
+						var baseFlavour = document.getElementById("builder-flavour").value;
+						var frosting = document.getElementById("builder-frosting").value;
+						var secondFlavour = document.getElementById("builder-second-flavour").value;
+						var secondFrosting = document.getElementById("builder-second-frosting").value;
+						var toppings = Array.prototype.slice.call(
+							document.querySelectorAll('input[name="builder-topping"]:checked')
+						).map(function (input) {
+							return input.value;
+						});
+						var addCandleSets = document.getElementById("builder-add-candle-sets").checked;
+						var candleSetInput = document.getElementById("builder-candle-sets");
+						if (addCandleSets && !candleSetInput.checkValidity()) {
+							setBuilderStatus("Enter a whole number of candle sets from 1 to 20.");
+							candleSetInput.focus();
+							return;
+						}
+						var candleSets = getCandleSetCount();
+						var candlePrice = candleSets * 2;
+						var fillingRequest = document.getElementById("builder-filling-request").value.trim();
+						var addNumberCandles = document.getElementById("builder-add-number-candles").checked;
+						var numberCandleRequest = addNumberCandles ?
+							document.getElementById("builder-number-candles").value.trim() : "";
+						var numberCandleCount = getNumberCandleCount(numberCandleRequest);
+						if (addNumberCandles && numberCandleCount === 0) {
+							setBuilderStatus("Enter the digit or digits for the number-shaped candles.");
+							document.getElementById("builder-number-candles").focus();
+							return;
+						}
+						var numberCandlePrice = numberCandleCount * 1.5;
+						var candleRequest = document.getElementById("builder-candles").value.trim();
+						var decorationRequest = document.getElementById("builder-decorations").value.trim();
+						var hasGanache = frosting === "Chocolate ganache" ||
+							(orderType === "cupcakes" && secondFrosting === "Chocolate ganache");
+						var price = basePrice + toppings.length + (hasGanache ? 1 : 0) + candlePrice + numberCandlePrice;
+						var orderName = (orderType === "cupcakes" ? "Cupcakes" :
+							(orderType === "tiered" ? "Two-tier cake" : "Single-tier cake")) +
+							" (" + selectedSize.textContent.split(" — ")[0] + ")";
+						var details = ["Base flavour: " + baseFlavour];
+						if (orderType === "cupcakes" && secondFlavour) {
+							details.push("Second flavour: " + secondFlavour);
+						}
+						details.push("Frosting: " + frosting);
+						if (orderType === "cupcakes" && secondFrosting) {
+							details.push("Second frosting: " + secondFrosting);
+						}
+						if (toppings.length) {
+							details.push("Toppings: " + toppings.join(", "));
+						}
+						if (fillingRequest) {
+							details.push("Filling request (not priced; confirm by quote): " + fillingRequest);
+						}
+						if (candleSets) {
+							details.push((candleSets * 6) + " candles (estimated at " + formatPrice(candlePrice) + "; £2 for 6)");
+						}
+						if (numberCandleRequest) {
+							if (numberCandleCount) {
+								details.push("Number-shaped candles: " + numberCandleRequest + " (" + numberCandleCount + " at £1.50 each = " + formatPrice(numberCandlePrice) + ")");
+							} else {
+								details.push("Number-shaped candles (not priced; enter digits or confirm by quote): " + numberCandleRequest);
+							}
+						}
+						if (candleRequest) {
+							details.push("Candle details (may change price; confirm by quote): " + candleRequest);
+						}
+						if (decorationRequest) {
+							details.push("Extra decorations (not priced; confirm by quote): " + decorationRequest);
+						}
+
+						basket.push({
+							id: "custom-" + Date.now() + "-" + (customItemSequence++),
+							name: orderName,
+							price: price,
+							quantity: 1,
+							details: details.join("; ")
+						});
+
+						var saved = saveBasket();
+						renderBasket();
+						if (saved) {
+							var hasUnpricedExtras = fillingRequest || (numberCandleRequest && !numberCandleCount) || candleRequest || decorationRequest;
+							var note = hasUnpricedExtras ? " Custom requests are not included in the estimate and need quote confirmation." : "";
+							setBuilderStatus(orderName + " added to your basket at an estimated " + formatPrice(price) + "." + note);
+							setStatus(orderName + " added to your basket.");
+						}
+					});
+
+					basket = loadBasket();
+					renderBasket();
+					updateBuilderSizeOptions();
+					updateDeliveryPostcodeRequirement();
+					updateCandleSetOptions();
+					updateNumberCandleOptions();
+				}());
+			</script>
 
 	</body>
 </html>
